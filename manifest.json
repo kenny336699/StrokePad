@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "StrokePad 手寫板",
+  "version": "1.0",
+  "description": "繁體中文手寫辨識輸入板，支援即時辨識與選字",
+  "permissions": ["activeTab", "clipboardWrite"],
+  "host_permissions": [
+    "https://www.google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }
+}
